@@ -1,0 +1,6 @@
+{
+  "name": "PV-Anlage-Karten",
+  "filename": "pv-anlage-karten.js",
+  "render_readme": true,
+  "homeassistant": "2024.3.0"
+}
